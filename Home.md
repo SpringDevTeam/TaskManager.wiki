@@ -12,7 +12,7 @@
 * Id (Long) (in Base Entity)
 * Title (String)
 * Description (String)
-* Label (Enum)
+* Task Label (Enum)
 * CreatedAt (Date)
 * ModifiedAt (Date)
 * Deadline (Date)
