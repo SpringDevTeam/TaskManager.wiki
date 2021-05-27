@@ -7,6 +7,7 @@
 * Job Title (Enum)
 * Email (String)
 * Password (String)
+* Projects (Set of Projects)
 
 ## Task Entity
 * Id (Long) (in Base Entity)
